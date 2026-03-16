@@ -3,5 +3,11 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
+  },
+  "react-native.android.sdkPath": "C:\\Users\\vikey\\AppData\\Local\\Android\\Sdk",
+  "terminal.integrated.env.windows": {
+    "ANDROID_HOME": "C:\\Users\\vikey\\AppData\\Local\\Android\\Sdk",
+    "ANDROID_SDK_ROOT": "C:\\Users\\vikey\\AppData\\Local\\Android\\Sdk",
+    "PATH": "${env:PATH};C:\\Users\\vikey\\AppData\\Local\\Android\\Sdk\\platform-tools;C:\\Users\\vikey\\AppData\\Local\\Android\\Sdk\\emulator"
   }
 }
